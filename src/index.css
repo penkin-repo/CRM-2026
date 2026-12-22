@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* Tailwind v4 uses prefers-color-scheme for `dark:` by default; the app toggles theme via the `html.dark` class instead. */
+@custom-variant dark (&:where(.dark, .dark *));
+
 @layer base {
   body {
     font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Arial, sans-serif;
